@@ -1,0 +1,50 @@
+# Build outputs
+bin/
+obj/
+dist/
+build/
+out/
+publish/
+
+# Dependencies
+node_modules/
+packages/
+
+# Environment and secrets
+.env
+.env.*
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+logs/
+*.log
+*.binlog
+
+# IDE and editor state
+.vs/
+.vscode/
+.idea/
+*.rsuser
+*.DotSettings.user
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.bak
+~$*
+
+# Test and coverage output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
